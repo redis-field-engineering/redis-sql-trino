@@ -29,7 +29,7 @@ services:
     hostname: trino
     container_name: trino
     ports:
-      - "8080:8080"
+      - "127.0.0.1:8080:8080"
     environment:
       REDISEARCH_URI: ${REDISEARCH_URI:?Set REDISEARCH_URI to your Redis Software or Redis Cloud database}
       REDISEARCH_USERNAME: ${REDISEARCH_USERNAME:-}
