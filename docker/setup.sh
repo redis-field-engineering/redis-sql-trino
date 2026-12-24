@@ -51,5 +51,5 @@ else
     exit 1
 fi
 
-# run-trino sets node.id to the container hostname
-exec /usr/lib/trino/bin/run-trino
+# Use the launch command from the Trino base image.
+exec /usr/lib/trino/bin/launcher run --etc-dir /etc/trino

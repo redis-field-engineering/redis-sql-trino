@@ -293,7 +293,7 @@ The `early-access` tag is built from every push to `master`; `latest` and versio
 
 [source,console]
 ----
-docker run -d --name trino -p 8080:8080 -e REDISEARCH_URI=redis://host.docker.internal:6379 fieldengineering/redis-sql-trino:early-access
+docker run -d --name trino -p 127.0.0.1:8080:8080 -e REDISEARCH_URI=redis://host.docker.internal:6379 fieldengineering/redis-sql-trino:early-access
 docker exec -it trino trino --catalog redisearch --schema default
 ----
 
